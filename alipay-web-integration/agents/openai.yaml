@@ -1,0 +1,6 @@
+interface:
+  display_name: "支付宝网页接入"
+  short_description: "操作支付宝网页、推进审核期间配置与联调，并随实际接入更新经验"
+  default_prompt: "使用 $alipay-web-integration 完成当前项目的支付宝网页接入，审核期间继续推进可独立完成的工作，并更新已验证的操作经验。"
+policy:
+  allow_implicit_invocation: true
